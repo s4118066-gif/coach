@@ -1,0 +1,14 @@
+google-adk==1.14.0
+python-dotenv
+google-cloud-logging
+google-cloud-datastore
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+crewai[tools]==0.28.8
+langchain-community
+mcp>=0.1.0
+pandas
+sqlalchemy
+fastapi
+uvicorn
